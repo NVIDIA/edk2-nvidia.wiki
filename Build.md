@@ -1,8 +1,9 @@
 # Building EDK2 for NVIDIA platforms
 
-EDK2 for NVIDIA can be built using the following instructions.  In these
-instructions, we'll create a workspace.  We'll clone the source into the
-workspae and run the build.
+EDK2 for NVIDIA can be built using the following instructions.
+
+In these instructions, we'll first create a workspace using edkrepo.  Then
+we'll run the build inside the workspace.
 
 ## Install edkrepo
 
@@ -19,8 +20,8 @@ https://github.com/tianocore/edk2-edkrepo
 
 Briefly, to install edkrepo v2.1.2 (use a newer version, if available):
 ```
-mkdir edk2repo
-cd edk2repo
+mkdir edkrepo
+cd edkrepo
 wget https://github.com/tianocore/edk2-edkrepo/releases/download/edkrepo-v2.1.2/edkrepo-2.1.2.tar.gz
 tar xvf edkrepo-2.1.2.tar.gz
 sudo ./install.py
@@ -28,27 +29,32 @@ sudo ./install.py
 
 ## Configure edkrepo
 
-edk2repo uses manifests to build workspaces.  NVIDIA's edkrepo manifests are located at:
-ssh://git@gitlab-master.nvidia.com:12051/jake/edk2-edkrepo-manifest.git
+edkrepo uses manifests to build workspaces and manifests are fetched from
+repositories.  To build an NVIDIA workspace, edkrepo must first be configured
+with NVIDIA's manifest repository.
 
 Configure edkrepo with NVIDIA's manifest repo:
 ```
-edkrepo manifest-repos add nvidia ssh://git@gitlab-master.nvidia.com:12051/jake/edk2-edkrepo-manifest.git rel-34 nvidia
+edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifest.git rel-34 nvidia
 ```
 
 ## Create workspace
 
-To create a workspace:
+Now, edkrepo can be used to create workspaces for NVIDIA platforms.
+
+For example, to create a workspace for Jetson:
 ```
 edkrepo clone nvidia-uefi NVIDIA-Jetson rel-34
 ```
 
 ## Build EDK2 for NVIDIA
 
-To build, change directory into the workspace and follow the instructions in a
-platform's Build.md.  For example, to read the instructions for Jetson:
+To build a platform, change directory into the workspace and follow the
+instructions in the platform's Build.md.  For example, to read the instructions
+for Jetson:
 
 ```
 cd nvidia-uefi
 more edk2-nvidia/Platform/NVIDIA/Jetson/Build.md
+# Follow instructions in Build.md
 ```
