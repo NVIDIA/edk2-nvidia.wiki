@@ -1,5 +1,5 @@
 #### Wiki Navigation:
 
 **[Home](Home.md)**<br/>
-[Build](Build.md)<br/>
-[Flash](Flash.md)<br/>
+[Build EDK2 for NVIDIA](Build)<br/>
+[Flash to Jetson](Flash)<br/>

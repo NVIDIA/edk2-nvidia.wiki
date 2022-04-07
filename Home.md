@@ -2,5 +2,5 @@
 
 This repository supports NVIDIA platforms on EDK2.
 
-* [Build](Build.md)
-* [Flash](Flash.md)
+* [Build EDK2 for NVIDIA](Build)
+* [Flash to Jetson](Flash)
