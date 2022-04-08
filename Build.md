@@ -1,6 +1,6 @@
-# Building EDK2 for NVIDIA platforms
+# Building UEFI for NVIDIA Jetson
 
-EDK2 for NVIDIA can be built using the following instructions.
+UEFI for NVIDIA Jetson can be built using the following instructions.
 
 In these instructions, we'll first create a workspace using edkrepo.  Then
 we'll run the build inside the workspace.
@@ -47,7 +47,7 @@ For example, to create a workspace for Jetson:
 edkrepo clone nvidia-uefi NVIDIA-Jetson rel-34
 ```
 
-## Build EDK2 for NVIDIA
+## Build UEFI
 
 To build a platform, change directory into the workspace and follow the
 instructions in the platform's Build.md.  For example, to read the instructions
