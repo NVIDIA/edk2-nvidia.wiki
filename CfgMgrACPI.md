@@ -1,6 +1,8 @@
 # Configuration Manager and ACPI Tables
 Feature Name: Configuration Manager and ACPI Table Generation
+
 PI Phase supported: DXE
+
 SMM Required: No
 
 ## References
