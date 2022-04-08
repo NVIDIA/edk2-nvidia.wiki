@@ -41,10 +41,12 @@ Currently some config info is also collected within individual device drivers an
 ## Modules
 ### edk2-nvidia/Silicon/NVIDIA/Library/ConfigurationManagerLib
 This library parses the device tree and collect configuration info for various HW devices. It generates structures and add them to Platform Repository
+### edk2-nvidia/Silicon/NVIDIA/Tegra/T194/Drivers/ConfigurationManager
+This driver provides the Xavier (T194) specific configuration data used to generate ACPI
+### edk2-nvidia/Silicon/NVIDIA/Tegra/T234/Drivers/ConfigurationManager
+This driver provides the Orin (T234) specific configuration data used to generate ACPI
 ### edk2/DynamicTablesPkg/Library/Acpi
 This library has the ACPI Table generators
-### edk2/DynamicTablesPkg/Library/FdtHwInfoParserLib
-This library has parsers for flattened device tree
 
 ## ACPI Table generation
 ACPI Data tables contain simple data and no AML byte code. These tables include MADT, IORT, PPTT, SRAT etc.
