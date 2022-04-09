@@ -35,14 +35,14 @@ with NVIDIA's manifest repository.
 
 Configure edkrepo with NVIDIA's manifest repo:
 ```
-edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifest.git rel-34 nvidia
+edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifest.git main nvidia
 ```
 
 ## Create workspace
 
 Now, edkrepo can be used to create workspaces for NVIDIA platforms.
 
-For example, to create a workspace for Jetson:
+For example, to create a workspace for Jetson Linux 34.x:
 ```
 edkrepo clone nvidia-uefi NVIDIA-Jetson rel-34
 ```
