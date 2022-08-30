@@ -5,6 +5,12 @@ UEFI for NVIDIA Jetson can be built using the following instructions.
 In these instructions, we'll first create a workspace using edkrepo.  Then
 we'll run the build inside the workspace.
 
+## Supported OS
+
+These instructions have been verified on Ubuntu 18.x and Ubuntu 20.x.  Other
+operating systems may work, but they have not been tested.  Ubuntu 16.x is
+known to not work.
+
 ## Install edkrepo
 
 To create the workspace and clone the source, we use
