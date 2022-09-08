@@ -26,11 +26,19 @@ https://github.com/tianocore/edk2-edkrepo
 
 Briefly, to install edkrepo v2.1.2 (use a newer version, if available):
 ```
+sudo apt-get install git python3 python3-setuptools python3-pip
 mkdir edkrepo
 cd edkrepo
 wget https://github.com/tianocore/edk2-edkrepo/releases/download/edkrepo-v2.1.2/edkrepo-2.1.2.tar.gz
 tar xvf edkrepo-2.1.2.tar.gz
-sudo ./install.py
+sudo ./install.py --user ${USER}
+cd ..
+```
+
+Also, after the installation, make sure the current user owns edkrepo's
+configuration files:
+```
+sudo chown -R ${USER}. ~/.edkrepo
 ```
 
 ## Configure edkrepo
@@ -46,12 +54,17 @@ edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifes
 
 ## Create workspace
 
-Now, edkrepo can be used to create workspaces for NVIDIA platforms.
+Now, edkrepo can be used to create workspaces for NVIDIA platforms.  This is
+done using the `clone` command.  The `clone` command needs to know where to
+create the workspace, what project to use, and which combination to sync.
 
-For example, to create a workspace for Jetson Linux 35.x:
+For example:
 ```
 edkrepo clone nvidia-uefi NVIDIA-Jetson rel-35
 ```
+
+This will create a workspace in `nvidia-uefi` using the `rel-35` combination
+from the `NVIDIA-Jetson` project.
 
 ## Build UEFI
 
