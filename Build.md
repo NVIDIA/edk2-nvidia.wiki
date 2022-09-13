@@ -56,14 +56,15 @@ edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifes
 
 Now, edkrepo can be used to create workspaces for NVIDIA platforms.  This is
 done using the `clone` command.  The `clone` command needs to know where to
-create the workspace, what project to use, and which combination to sync.
+create the workspace, what project to use, and which combination to sync.  For
+a list of available combinations, see [NVIDIA Edkrepo Combinations](Combos).
 
 For example:
 ```
-edkrepo clone nvidia-uefi NVIDIA-Jetson rel-35
+edkrepo clone nvidia-uefi NVIDIA-Jetson main
 ```
 
-This will create a workspace in `nvidia-uefi` using the `rel-35` combination
+This will create a workspace in `nvidia-uefi` using the `main` combination
 from the `NVIDIA-Jetson` project.
 
 ## Build UEFI
