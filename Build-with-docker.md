@@ -69,14 +69,19 @@ edk2_docker edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edk
 
 ## Create workspace
 
-Now, edkrepo can be used to create workspaces for NVIDIA platforms.
+Now, edkrepo can be used to create workspaces for NVIDIA platforms.  This is
+done using the `clone` command.  The `clone` command needs to know where to
+create the workspace, what project to use, and which combination to sync.  For
+a list of available combinations, see [NVIDIA Edkrepo Combinations](Combos).
 
-For example, to create a workspace for Jetson main under /build, which has been
-configured as the build root:
+For example, this will create a workspace in `nvidia-uefi` using the `main`
+combination from the `NVIDIA-Jetson` project.  It will be created under
+`/build`, which has been configured as the build root:
 ```
 cd /build
 edk2_docker edkrepo clone nvidia-uefi NVIDIA-Jetson main
 ```
+
 
 ## Build UEFI
 

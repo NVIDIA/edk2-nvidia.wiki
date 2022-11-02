@@ -59,13 +59,11 @@ done using the `clone` command.  The `clone` command needs to know where to
 create the workspace, what project to use, and which combination to sync.  For
 a list of available combinations, see [NVIDIA Edkrepo Combinations](Combos).
 
-For example:
+For example, this will create a workspace in `nvidia-uefi` using the `main`
+combination from the `NVIDIA-Jetson` project.
 ```
 edkrepo clone nvidia-uefi NVIDIA-Jetson main
 ```
-
-This will create a workspace in `nvidia-uefi` using the `main` combination
-from the `NVIDIA-Jetson` project.
 
 ## Build UEFI
 
