@@ -65,14 +65,35 @@ combination from the `NVIDIA-Jetson` project.
 edkrepo clone nvidia-uefi NVIDIA-Jetson main
 ```
 
+## Install EDK2 developer environment
+
+The following tools are required:
+  - ARM cross compiler
+  - Host build tools
+  - Python 3.6 or later, including virtualenv
+  - Git
+  - Mono
+  - Misc tools and libraries
+
+Steps to install requirements:
+1. Install all required packages:
+
+    ```
+    sudo apt-get update
+    sudo apt-get install build-essential uuid-dev git gcc python3 \
+                         virtualenv gcc-aarch64-linux-gnu \
+                         device-tree-compiler
+    ```
+
+2. Install mono following the [edk2-pytool note on NuGet on Linux](https://github.com/tianocore/edk2-pytool-extensions/blob/8eb246732fbecf3b15e258206c2872892bbb8fbf/docs/usability/using_extdep.md#a-note-on-nuget-on-linux).
+
+
 ## Build UEFI
 
-To build a platform, change directory into the workspace and follow the
-instructions in the platform's Build.md.  For example, to read the instructions
-for Jetson:
+To build a platform, change directory into the workspace and run the platform's
+build.sh. For example, to build Jetson:
 
 ```
 cd nvidia-uefi
-more edk2-nvidia/Platform/NVIDIA/Jetson/Build.md
-# Follow instructions in Build.md
+edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
 ```
