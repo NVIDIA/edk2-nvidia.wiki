@@ -30,7 +30,7 @@ Provides a centralized list of configuration entries used in NVIDIA systems
 |SerialTypeConfig|Internal|Used to limit which UART options are displayed on configuration form. Set|BS|UINT8<br>0x00 - 16550<br>0x01 - SBSA<br>0xFF - Undefined<br>Set based on uart type on target via PCD|
 |SerialPortConfig|Internal|Used to direct ACPI generation for serial port|BS\|NV|UINT8<br>0x00 - Full 16550 support in SPCR<br>0x01 - Nvidia 16550 support in SPCR<br>0x02 - Nvidia 16550 support in DBG2<br>0x03 - SBSA UART in SPCR<br>0x04 - SBSA Uart in DBG2<br>0xFF - Disabled<br>Default based on PCD|
 |"Ethernet node name in DTB"|Internal|Override for MAC address. Should try to create better naming for override|BS\|NV|6 byte array|	
-|FmpCapsuleSinglePartitionName|Public|Partition name to update with single-image development capsule|BS\|NV\|RT|CHAR16 string|	
+|FmpCapsuleSinglePartitionChain|Public|Boot chain to update with single-image development capsule|BS\|NV\|RT|UINT8<br>0-A partition<br>1-B partition|	
 |RTC_OFFSET|Internal|Offset from pmic stored time to current time in seconds|BS\|NV|INT64|	
 |PlatformBootOrderSet|Internal|Indicates that initial boot order override is complete so that user changes are respected|BS\|NV|BOOLEAN|
 |PlatformConfigData|Internal|Hash of dtb/uefi to detect firmware update to override quick boot settings|BS\|NV|typedef struct {<be>UINT8 DtbHash[SHA256_DIGEST_SIZE];<br>CHAR8 UEFIVersion[UEFI_VERSION_STRING_SIZE];<br>OS_HARDWARE_DESCRIPTION OsHardwareDescription;<br>} PLATFORM_CONFIGURATION_DATA;	
