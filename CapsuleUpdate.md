@@ -47,5 +47,5 @@ Library to access system firmware images within a capsule's FMP data area.
 ### Single Image Capsule Update
 The Capsule Update feature updates all system firmware images.  For development purposes, a capsule with a single firmware image may also be used to update that image in one boot chain.
 
-The enable this support, the PCD gNVIDIATokenSpaceGuid.PcdFmpSingleImageUpdate must be set to TRUE.  Before a single image capsule is processed, the FmpCapsuleSinglePartitionChain UEFI variable (GUID=781e084c-a330-417c-b678-38e696380cb9) must be set to the desired boot chain to be updated (0=A, 1=B).
+The enable this support, the PCD gNVIDIATokenSpaceGuid.PcdFmpSingleImageUpdate must be set to TRUE.  Before a single image capsule is processed, the FmpCapsuleSinglePartitionChain UEFI variable (GUID=781e084c-a330-417c-b678-38e696380cb9) must be set to the desired boot chain to be updated (0=A, 1=B).  An active boot chain firmware image can only be updated if the PCD gNVIDIATokenSpaceGuid.PcdOverwriteActiveFwPartition is set to TRUE.
 
