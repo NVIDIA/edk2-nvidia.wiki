@@ -6,3 +6,7 @@ docker, the build environment must be setup manually.
 
 * [Build with docker](Build-with-docker) (recommended)
 * [Build without docker](Build-without-docker)
+
+Additional information:
+
+* [Adding IntelUndi driver](Build-add-intelundi) for Server
