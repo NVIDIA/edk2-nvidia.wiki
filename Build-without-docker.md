@@ -70,7 +70,7 @@ edkrepo clone nvidia-uefi NVIDIA-Jetson main
 The following tools are required:
   - ARM cross compiler
   - Host build tools
-  - Python 3.6 or later, including virtualenv
+  - Python 3.9 or later, including virtualenv
   - Git
   - Mono
   - Misc tools and libraries
