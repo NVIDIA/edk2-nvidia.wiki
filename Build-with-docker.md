@@ -1,6 +1,6 @@
-# Building UEFI for NVIDIA Jetson with docker
+# Building UEFI for NVIDIA Platforms with docker
 
-UEFI for NVIDIA Jetson can be built using the following instructions.
+UEFI for NVIDIA Platforms can be built using the following instructions.
 
 In these instructions, we'll first install and configure docker.  Then we'll
 use the Ubuntu 20 dev image to create a workspace and run the build.
@@ -19,7 +19,7 @@ sudo usermod -a -G docker ${USER}
 
 ## Configure docker
 
-To build UEFI for NVIDIA Jetson, we'll use the Ubuntu-20 dev image from the
+To build UEFI for NVIDIA Platforms, we'll use the Ubuntu-20 dev image from the
 tianocore/containers repository.  This image requires parameters identifying
 the host user and home directory. In addition, you'll also need to mount a
 build root, which will contain the workspace.  These parameters result in a
@@ -75,20 +75,29 @@ create the workspace, what project to use, and which combination to sync.  For
 a list of available combinations, see [NVIDIA Edkrepo Combinations](Combos).
 
 For example, this will create a workspace in `nvidia-uefi` using the `main`
-combination from the `NVIDIA-Jetson` project.  It will be created under
+combination from the `NVIDIA-Platforms` project.  It will be created under
 `/build`, which has been configured as the build root:
 ```
 cd /build
-edk2_docker edkrepo clone nvidia-uefi NVIDIA-Jetson main
+edk2_docker edkrepo clone nvidia-uefi NVIDIA-Platforms main
 ```
 
 
 ## Build UEFI
 
 To build a platform, change directory into the workspace and run the platform's
-build.sh.  For example, to build Jetson:
+build.sh.
+
+For example, to build Jetson:
 
 ```
 cd nvidia-uefi
 edk2_docker edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
+```
+
+To build Server:
+
+```
+cd nvidia-uefi
+edk2_docker edk2-nvidia/Platform/NVIDIA/Server/build.sh
 ```
