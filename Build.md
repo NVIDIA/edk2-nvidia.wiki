@@ -1,6 +1,6 @@
-# Building UEFI for NVIDIA Jetson
+# Building UEFI for NVIDIA Platforms
 
-UEFI for NVIDIA Jetson can be built using a docker image or without docker. The
+UEFI for NVIDIA Platforms can be built using a docker image or without docker. The
 docker image provides all the necessary build tools and environment.  Without
 docker, the build environment must be setup manually.
 

@@ -10,7 +10,7 @@ edkrepo manifest-repos add nvidia https://github.com/NVIDIA/edk2-edkrepo-manifes
 
 Then, a workspace can be cloned:
 ```
-edkrepo clone <workspace_root> NVIDIA-Jetson <combo>
+edkrepo clone <workspace_root> NVIDIA-Platforms <combo>
 ```
 
 The workspace will be created under `workspace_root`.  `<combo>` must be a

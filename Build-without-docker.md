@@ -1,6 +1,6 @@
-# Building UEFI for NVIDIA Jetson without docker
+# Building UEFI for NVIDIA Platforms without docker
 
-UEFI for NVIDIA Jetson can be built using the following instructions.
+UEFI for NVIDIA Platforms can be built using the following instructions.
 
 In these instructions, we'll first create a workspace using edkrepo.  Then
 we'll run the build inside the workspace.
@@ -60,9 +60,9 @@ create the workspace, what project to use, and which combination to sync.  For
 a list of available combinations, see [NVIDIA Edkrepo Combinations](Combos).
 
 For example, this will create a workspace in `nvidia-uefi` using the `main`
-combination from the `NVIDIA-Jetson` project.
+combination from the `NVIDIA-Platforms` project.
 ```
-edkrepo clone nvidia-uefi NVIDIA-Jetson main
+edkrepo clone nvidia-uefi NVIDIA-Platforms main
 ```
 
 ## Install EDK2 developer environment
@@ -91,9 +91,18 @@ Steps to install requirements:
 ## Build UEFI
 
 To build a platform, change directory into the workspace and run the platform's
-build.sh. For example, to build Jetson:
+build.sh.
+
+For example, to build Jetson:
 
 ```
 cd nvidia-uefi
-edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
+edk2_docker edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
+```
+
+To build Server:
+
+```
+cd nvidia-uefi
+edk2_docker edk2-nvidia/Platform/NVIDIA/Server/build.sh
 ```

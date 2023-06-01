@@ -1,9 +1,9 @@
 # Welcome to the edk2-nvidia wiki!
 
-This repository supports UEFI for NVIDIA Jetson.
+This repository supports UEFI for NVIDIA Platforms.
 
-* [Build UEFI for NVIDIA Jetson](Build)
-* [Flash UEFI to NVIDIA Jetson](Flash)
+* [Build UEFI for NVIDIA Platforms](Build)
+* [Flash UEFI to NVIDIA Platforms](Flash)
 * [Feature documentation](Features)
 * [Software Components](ComponentList)
 * [Additional references](References)
