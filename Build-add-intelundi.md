@@ -38,6 +38,7 @@ the [build instructions](Build).
 
     # Unpack the driver
     unzip ../../IntelUndi/APPS/EFI/OPENSRC/XGigUndiDxe.zip
+    unzip -n ../../IntelUndi/APPS/EFI/OPENSRC/i40eUndiDxe.zip
 
 ## Build
 Before building the following environment must be set:
