@@ -17,11 +17,11 @@ The workspace will be created under `workspace_root`.  `<combo>` must be a
 value listed in the following table.
 
 ## Available Combinations
-| Combo | Description |
-|------|------|
-| main | The main codeline, which will always track the most recent code. |
-| rel-35 | The rel-35 codeline, which is a stable codeline.   |
-| rel-35-updates | The rel-35 codeline, plus specific updates that may not have been added to the rel-35 codeline yet. |
-| jetson-r35.1 | The jetson-r35.1 release.  See [Jetson Linux 35.1](https://developer.nvidia.com/embedded/jetson-linux-r351).  |
-| rel-34 | The rel-34 codeline, which was a pre-GA codeline.  It has been replaced by the rel-35 codeline. |
-| rel-34-updates | The rel-34 codeline, plus specific updates that may not have been added to the rel-34 codeline yet. |
+| Combo | Type | Description |
+|------|------|------|
+| main |       | The main codeline, which will always track the most recent pre-release code |
+| uefi-202305 | pre-release | uefi-202305 pre-release |
+| r35.2.1 | stable | Jetson Linux 35.2.1 release |
+| r35.2.1-updates | stable | Jetson Linux 35.2.1 release, plus updates |
+| r35.3.1 | stable | Jetson Linux 35.3.1 release |
+| r35.3.1-updates | stable | Jetson Linux 35.3.1 release, plus updates |
