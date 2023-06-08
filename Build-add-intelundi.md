@@ -15,10 +15,10 @@ Download PREBOOT.zip [here](https://www.intel.com/content/www/us/en/download/157
 
 ## Unpack
 We'll unpack PREBOOT.zip into a temporary directory and then create
-"edk2-intelundi/IntelUndiPkg".  The source is inside XGigUndiDxe.zip, which is
-wrapped inside additional zip layers.
+"edk2-intelundi".  The source is inside zip files, which are wrapped inside
+additional zip layers.
 
-The following instructions assume a workspace has already been using
+The following instructions assume a workspace has already been created using
 the [build instructions](Build).
 
     # Unpack PREBOOT.zip into a temporary directory
@@ -30,22 +30,29 @@ the [build instructions](Build).
     # Inside PREBOOT.zip is a self-extracting zip archive, PREBOOT.exe.  We can
     # just unzip it too instead of running it.
     unzip PREBOOT.exe
-
-    # Create the package path structure
     cd ..
-    mkdir -p edk2-intelundi/IntelUndiPkg/
-    cd edk2-intelundi/IntelUndiPkg/
 
-    # Unpack the driver
-    unzip ../../IntelUndi/APPS/EFI/OPENSRC/XGigUndiDxe.zip
-    unzip -n ../../IntelUndi/APPS/EFI/OPENSRC/i40eUndiDxe.zip
+    # Unpack the driver XGig driver
+    mkdir -p edk2-intelundi/XGigUndiDxe/IntelUndiPkg
+    cd edk2-intelundi/XGigUndiDxe/IntelUndiPkg/
+    unzip ../../../IntelUndi/APPS/EFI/OPENSRC/XGigUndiDxe.zip
+    cd -
+
+    # Unpack the i40e driver
+    mkdir -p edk2-intelundi/i40eUndiDxe/IntelUndiPkg
+    cd edk2-intelundi/i40eUndiDxe/IntelUndiPkg/
+    unzip ../../../IntelUndi/APPS/EFI/OPENSRC/i40eUndiDxe.zip
+    cd -
 
 ## Build
-Before building the following environment must be set:
+Before building the following environment must be set.  Add the following to
+`edk2-nvidia/Platform/NVIDIA/Server/build.sh` prior to the "Prepare and build"
+steps:
 
     STUART_BUILD_OPTIONS="--verbose"
-    STUART_BUILD_OPTIONS+=" --insert-packages-path edk2-intelundi"
+    STUART_BUILD_OPTIONS+=" --insert-packages-path edk2-intelundi/XGigUndiDxe"
+    STUART_BUILD_OPTIONS+=" --insert-packages-path edk2-intelundi/i40eUndiDxe"
     STUART_BUILD_OPTIONS+=" BLD_*_ENABLE_INTELUNDI=1"
     export STUART_BUILD_OPTIONS
 
-Once set, the Server platform can be built as normal.
+Once added, the Server platform can be built as normal.
