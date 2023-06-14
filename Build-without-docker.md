@@ -97,12 +97,12 @@ For example, to build Jetson:
 
 ```
 cd nvidia-uefi
-edk2_docker edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
+edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
 ```
 
 To build Server:
 
 ```
 cd nvidia-uefi
-edk2_docker edk2-nvidia/Platform/NVIDIA/Server/build.sh
+edk2-nvidia/Platform/NVIDIA/Server/build.sh
 ```
