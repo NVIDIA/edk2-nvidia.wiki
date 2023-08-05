@@ -29,7 +29,8 @@ value listed in the following table.
 | uefi-202305.1-updates | stable | uefi-202305.1 release, plus updates |
 | uefi-202305 | pre-release | uefi-202305.0 pre-release |
 | stable202210 | stable | The 202210 codeline |
-| r35.4.1 | stable | Jetson Linux 35.4.1 release |
+| uefi-202210.3 | stable | uefi-202210.3 release, which was incorporated into Jetson Linux 35.4.1 |
+| r35.4.1 | stable | An alias for uefi-202210.3 |
 | r35.4.1-updates | stable | Jetson Linux 35.4.1 release, plus updates |
 | r35.3.1 | stable | Jetson Linux 35.3.1 release |
 | r35.3.1-updates | stable | Jetson Linux 35.3.1 release, plus updates |
