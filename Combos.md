@@ -20,13 +20,18 @@ value listed in the following table.
 | Combo | Type | Description |
 |------|------|------|
 | main |       | The main codeline, which will always track the most recent pre-release code |
+| uefi-202307.0 | stable | uefi-202307.0 release |
+| uefi-202307.0-updates | stable | uefi-202307.0 release, plus updates |
 | stable202305 | stable | The 202305 codeline, which is the current release codeline |
 | uefi-202305.2 | stable | uefi-202305.2 release |
 | uefi-202305.2-updates | stable | uefi-202305.2 release, plus updates |
 | uefi-202305.1 | stable | uefi-202305.1 release |
 | uefi-202305.1-updates | stable | uefi-202305.1 release, plus updates |
 | uefi-202305 | pre-release | uefi-202305.0 pre-release |
-| r35.2.1 | stable | Jetson Linux 35.2.1 release |
-| r35.2.1-updates | stable | Jetson Linux 35.2.1 release, plus updates |
+| stable202210 | stable | The 202210 codeline |
+| r35.4.1 | stable | Jetson Linux 35.4.1 release |
+| r35.4.1-updates | stable | Jetson Linux 35.4.1 release, plus updates |
 | r35.3.1 | stable | Jetson Linux 35.3.1 release |
 | r35.3.1-updates | stable | Jetson Linux 35.3.1 release, plus updates |
+| r35.2.1 | stable | Jetson Linux 35.2.1 release |
+| r35.2.1-updates | stable | Jetson Linux 35.2.1 release, plus updates |
