@@ -80,12 +80,35 @@ Steps to install requirements:
 
     ```
     sudo apt-get update
-    sudo apt-get install build-essential uuid-dev git gcc python3 \
-                         virtualenv gcc-aarch64-linux-gnu \
+    sudo apt-get install build-essential uuid-dev git gcc-10 g++-10 python3 \
+                         virtualenv g++-10-aarch64-linux-gnu gcc-10-aarch64-linux-gnu \
                          device-tree-compiler
     ```
 
-2. Install mono following the [edk2-pytool note on NuGet on Linux](https://github.com/tianocore/edk2-pytool-extensions/blob/8eb246732fbecf3b15e258206c2872892bbb8fbf/docs/usability/using_extdep.md#a-note-on-nuget-on-linux).
+3. Configure GCC-10 as the default:
+
+    ```
+    sudo update-alternatives \
+      --install /usr/bin/gcc gcc /usr/bin/gcc-10 100 \
+      --slave /usr/bin/g++ g++ /usr/bin/g++-10 \
+      --slave /usr/bin/gcc-ar gcc-ar /usr/bin/gcc-ar-10 \
+      --slave /usr/bin/gcc-nm gcc-nm /usr/bin/gcc-nm-10 \
+      --slave /usr/bin/gcc-ranlib gcc-ranlib /usr/bin/gcc-ranlib-10 \
+      --slave /usr/bin/gcov gcov /usr/bin/gcov-10
+    sudo update-alternatives \
+      --install /usr/bin/cpp cpp /usr/bin/cpp-10 100
+    sudo update-alternatives \
+      --install /usr/bin/aarch64-linux-gnu-gcc aarch64-linux-gnu-gcc /usr/bin/aarch64-linux-gnu-gcc-10 100 \
+      --slave /usr/bin/aarch64-linux-gnu-g++ aarch64-linux-gnu-g++ /usr/bin/aarch64-linux-gnu-g++-10 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-ar aarch64-linux-gnu-gcc-ar /usr/bin/aarch64-linux-gnu-gcc-ar-10 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-nm aarch64-linux-gnu-gcc-nm /usr/bin/aarch64-linux-gnu-gcc-nm-10 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-ranlib aarch64-linux-gnu-gcc-ranlib /usr/bin/aarch64-linux-gnu-gcc-ranlib-10 \
+      --slave /usr/bin/aarch64-linux-gnu-gcov aarch64-linux-gnu-gcov /usr/bin/aarch64-linux-gnu-gcov-10
+    sudo update-alternatives \
+      --install /usr/bin/aarch64-linux-gnu-cpp aarch64-linux-gnu-cpp /usr/bin/aarch64-linux-gnu-cpp-10 100
+    ```
+
+3. Install mono following the [instructions](https://www.mono-project.com/download/stable/#download-lin).
 
 
 ## Build UEFI
