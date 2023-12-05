@@ -20,8 +20,12 @@ value listed in the following table.
 | Combo | Type | Description |
 |------|------|------|
 | main |       | The main codeline, which will always track the most recent pre-release code |
-| uefi-202307.0 | stable | uefi-202307.0 release |
-| uefi-202307.0-updates | stable | uefi-202307.0 release, plus updates |
+| uefi-202308.1 | pre-release | uefi-202308.1 release |
+| uefi-202308.1-updates | pre-release | uefi-202308.1 release, plus updates |
+| uefi-202308.0 | pre-release | uefi-202308.0 release |
+| uefi-202308.0-updates | pre-release | uefi-202308.0 release, plus updates |
+| uefi-202307.0 | pre-release | uefi-202307.0 pre-release |
+| uefi-202307.0-updates | pre-release | uefi-202307.0 pre-release, plus updates |
 | stable202305 | stable | The 202305 codeline, which is the current release codeline |
 | uefi-202305.2 | stable | uefi-202305.2 release |
 | uefi-202305.2-updates | stable | uefi-202305.2 release, plus updates |
