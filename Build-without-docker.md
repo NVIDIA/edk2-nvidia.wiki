@@ -7,9 +7,8 @@ we'll run the build inside the workspace.
 
 ## Supported OS
 
-These instructions have been verified on Ubuntu 18.x and Ubuntu 20.x.  Other
-operating systems may work, but they have not been tested.  Ubuntu 16.x is
-known to not work.
+These instructions have been verified on Ubuntu 22.x.  Other operating systems
+may work, but they have not been tested.
 
 ## Install edkrepo
 
@@ -68,9 +67,9 @@ edkrepo clone nvidia-uefi NVIDIA-Platforms main
 ## Install EDK2 developer environment
 
 The following tools are required:
-  - ARM cross compiler
+  - ARM cross compiler (GCC 12.x)
   - Host build tools
-  - Python 3.9 or later, including virtualenv
+  - Python 3.10 or later, including virtualenv
   - Git
   - Mono
   - Misc tools and libraries
@@ -80,35 +79,33 @@ Steps to install requirements:
 
     ```
     sudo apt-get update
-    sudo apt-get install build-essential uuid-dev git gcc-10 g++-10 python3 \
-                         virtualenv g++-10-aarch64-linux-gnu gcc-10-aarch64-linux-gnu \
-                         device-tree-compiler
+    sudo apt-get install build-essential uuid-dev git gcc-12 g++-12 python3 \
+                         virtualenv g++-12-aarch64-linux-gnu gcc-12-aarch64-linux-gnu \
+                         device-tree-compiler mono-devel
     ```
 
-3. Configure GCC-10 as the default:
+3. Configure GCC-12 as the default:
 
     ```
     sudo update-alternatives \
-      --install /usr/bin/gcc gcc /usr/bin/gcc-10 100 \
-      --slave /usr/bin/g++ g++ /usr/bin/g++-10 \
-      --slave /usr/bin/gcc-ar gcc-ar /usr/bin/gcc-ar-10 \
-      --slave /usr/bin/gcc-nm gcc-nm /usr/bin/gcc-nm-10 \
-      --slave /usr/bin/gcc-ranlib gcc-ranlib /usr/bin/gcc-ranlib-10 \
-      --slave /usr/bin/gcov gcov /usr/bin/gcov-10
+      --install /usr/bin/gcc gcc /usr/bin/gcc-12 100 \
+      --slave /usr/bin/g++ g++ /usr/bin/g++-12 \
+      --slave /usr/bin/gcc-ar gcc-ar /usr/bin/gcc-ar-12 \
+      --slave /usr/bin/gcc-nm gcc-nm /usr/bin/gcc-nm-12 \
+      --slave /usr/bin/gcc-ranlib gcc-ranlib /usr/bin/gcc-ranlib-12 \
+      --slave /usr/bin/gcov gcov /usr/bin/gcov-12
     sudo update-alternatives \
-      --install /usr/bin/cpp cpp /usr/bin/cpp-10 100
+      --install /usr/bin/cpp cpp /usr/bin/cpp-12 100
     sudo update-alternatives \
-      --install /usr/bin/aarch64-linux-gnu-gcc aarch64-linux-gnu-gcc /usr/bin/aarch64-linux-gnu-gcc-10 100 \
-      --slave /usr/bin/aarch64-linux-gnu-g++ aarch64-linux-gnu-g++ /usr/bin/aarch64-linux-gnu-g++-10 \
-      --slave /usr/bin/aarch64-linux-gnu-gcc-ar aarch64-linux-gnu-gcc-ar /usr/bin/aarch64-linux-gnu-gcc-ar-10 \
-      --slave /usr/bin/aarch64-linux-gnu-gcc-nm aarch64-linux-gnu-gcc-nm /usr/bin/aarch64-linux-gnu-gcc-nm-10 \
-      --slave /usr/bin/aarch64-linux-gnu-gcc-ranlib aarch64-linux-gnu-gcc-ranlib /usr/bin/aarch64-linux-gnu-gcc-ranlib-10 \
-      --slave /usr/bin/aarch64-linux-gnu-gcov aarch64-linux-gnu-gcov /usr/bin/aarch64-linux-gnu-gcov-10
+      --install /usr/bin/aarch64-linux-gnu-gcc aarch64-linux-gnu-gcc /usr/bin/aarch64-linux-gnu-gcc-12 100 \
+      --slave /usr/bin/aarch64-linux-gnu-g++ aarch64-linux-gnu-g++ /usr/bin/aarch64-linux-gnu-g++-12 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-ar aarch64-linux-gnu-gcc-ar /usr/bin/aarch64-linux-gnu-gcc-ar-12 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-nm aarch64-linux-gnu-gcc-nm /usr/bin/aarch64-linux-gnu-gcc-nm-12 \
+      --slave /usr/bin/aarch64-linux-gnu-gcc-ranlib aarch64-linux-gnu-gcc-ranlib /usr/bin/aarch64-linux-gnu-gcc-ranlib-12 \
+      --slave /usr/bin/aarch64-linux-gnu-gcov aarch64-linux-gnu-gcov /usr/bin/aarch64-linux-gnu-gcov-12
     sudo update-alternatives \
-      --install /usr/bin/aarch64-linux-gnu-cpp aarch64-linux-gnu-cpp /usr/bin/aarch64-linux-gnu-cpp-10 100
+      --install /usr/bin/aarch64-linux-gnu-cpp aarch64-linux-gnu-cpp /usr/bin/aarch64-linux-gnu-cpp-12 100
     ```
-
-3. Install mono following the [instructions](https://www.mono-project.com/download/stable/#download-lin).
 
 
 ## Build UEFI

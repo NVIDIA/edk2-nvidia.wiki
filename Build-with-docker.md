@@ -3,7 +3,7 @@
 UEFI for NVIDIA Platforms can be built using the following instructions.
 
 In these instructions, we'll first install and configure docker.  Then we'll
-use the Ubuntu 20 dev image to create a workspace and run the build.
+use the Ubuntu 22 dev image to create a workspace and run the build.
 
 ## Install docker
 
@@ -19,7 +19,7 @@ sudo usermod -a -G docker ${USER}
 
 ## Configure docker
 
-To build UEFI for NVIDIA Platforms, we'll use the Ubuntu-20 dev image from the
+To build UEFI for NVIDIA Platforms, we'll use the Ubuntu-22 dev image from the
 tianocore/containers repository.  This image requires parameters identifying
 the host user and home directory. In addition, you'll also need to mount a
 build root, which will contain the workspace.  These parameters result in a
@@ -29,8 +29,8 @@ system and shell.
 
 For example, in bash, an alias can be created with:
 ```
-# Point to the Ubuntu-20 dev image
-export EDK2_DEV_IMAGE="ghcr.io/tianocore/containers/ubuntu-20-dev:latest"
+# Point to the Ubuntu-22 dev image
+export EDK2_DEV_IMAGE="ghcr.io/tianocore/containers/ubuntu-22-dev:latest"
 
 # Required
 export EDK2_USER_ARGS="-v \"${HOME}\":\"${HOME}\" -e EDK2_DOCKER_USER_HOME=\"${HOME}\""
