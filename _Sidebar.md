@@ -1,6 +1,6 @@
 #### Wiki Navigation:
 
-**[Home](Home.md)**<br/>
+**[Home](Home)**<br/>
 [Build](Build)<br/>
 [Flash](Flash)<br/>
 [Software Components](ComponentList)<br/>
