@@ -10,6 +10,11 @@ we'll run the build inside the workspace.
 These instructions have been verified on Ubuntu 22.x.  Other operating systems
 may work, but they have not been tested.
 
+* Ubuntu 18.x and earlier are known to not work.
+* There is a known issue with the GCC 10.5 toolchain in Ubuntu 20.x.  It
+  generates code that results in a spurious STACK FAULT on some images. A
+  work-around is [available](https://github.com/NVIDIA/edk2/pull/58).
+
 ## Install edkrepo
 
 To create the workspace and clone the source, we use
