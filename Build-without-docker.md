@@ -81,7 +81,7 @@ Steps to install requirements:
     sudo apt-get update
     sudo apt-get install build-essential uuid-dev git gcc-12 g++-12 python3 \
                          virtualenv g++-12-aarch64-linux-gnu gcc-12-aarch64-linux-gnu \
-                         device-tree-compiler mono-devel
+                         device-tree-compiler mono-devel lcov
     ```
 
 3. Configure GCC-12 as the default:
