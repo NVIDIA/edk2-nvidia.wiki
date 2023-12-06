@@ -3,6 +3,7 @@
 **[Home](Home)**<br/>
 [Build](Build)<br/>
 [Flash](Flash)<br/>
+[Combos](Combos)<br/>
 [Software Components](ComponentList)<br/>
 [Features](Features)<br/>
 <br/>
