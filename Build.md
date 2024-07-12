@@ -10,3 +10,4 @@ docker, the build environment must be setup manually.
 Additional information:
 
 * [Adding IntelUndi driver](Build-add-intelundi) for Server
+* [Adding Renesas USB driver](Build-add-renesas) for Server

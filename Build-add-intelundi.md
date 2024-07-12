@@ -49,7 +49,7 @@ Before building the following environment must be set.  Add the following to
 `edk2-nvidia/Platform/NVIDIA/Server/build.sh` prior to the "Prepare and build"
 steps:
 
-    STUART_BUILD_OPTIONS="--verbose"
+    STUART_BUILD_OPTIONS+=" --verbose"
     STUART_BUILD_OPTIONS+=" --insert-packages-path edk2-intelundi/XGigUndiDxe"
     STUART_BUILD_OPTIONS+=" --insert-packages-path edk2-intelundi/i40eUndiDxe"
     STUART_BUILD_OPTIONS+=" BLD_*_ENABLE_INTELUNDI=1"
