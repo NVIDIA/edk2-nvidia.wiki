@@ -23,8 +23,8 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | uefi-202404.0-updates | pre-release | [Jetson Linux 36.2](https://developer.nvidia.com/embedded/jetson-linux-r362) | uefi-202404.0 release, plus updates |
 | uefi-202403.0         | pre-release | [Jetson Linux 36.2](https://developer.nvidia.com/embedded/jetson-linux-r362) | uefi-202403.0 release |
 | uefi-202403.0-updates | pre-release | [Jetson Linux 36.2](https://developer.nvidia.com/embedded/jetson-linux-r362) | uefi-202403.0 release, plus updates |
-| r36.3                 | stable      | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | An alias for uefi-202402.1 |
-| r36.3-updates         | stable      | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | Jetson Linux 36.3 release, plus updates |
+| r36.3.0               | stable      | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | An alias for uefi-202402.1 |
+| r36.3.0-updates       | stable      | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | Jetson Linux 36.3 release, plus updates |
 | stable202402          | stable      | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | The 202402 codeline, which is the current release codeline |
 | uefi-202402.1         | stable      | [Jetson Linux 36.2](https://developer.nvidia.com/embedded/jetson-linux-r362) | uefi-202402.1 release |
 | uefi-202402.0         | pre-release | [Jetson Linux 36.2](https://developer.nvidia.com/embedded/jetson-linux-r362) | uefi-202402.0 release |
