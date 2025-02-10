@@ -73,7 +73,8 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | uefi-202305.2         | stable      | [Jetson Linux 35.3.1](https://developer.nvidia.com/embedded/jetson-linux-r3531) | uefi-202305.2 release |
 | uefi-202305.2-updates | stable      | [Jetson Linux 35.3.1](https://developer.nvidia.com/embedded/jetson-linux-r3531) | uefi-202305.2 release, plus updates |
 | stable202210          | stable      | [Jetson Linux 35.4.1](https://developer.nvidia.com/embedded/jetson-linux-r3541) | The 202210 codeline |
-| uefi-202210.5         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.4 release, which was incorporated into Jetson Linux 35.6.0 |
+| uefi-202210.6         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.6 release |
+| uefi-202210.5         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.5 release, which was incorporated into Jetson Linux 35.6.0 |
 | uefi-202210.4         | stable      | [Jetson Linux 35.5.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | uefi-202210.4 release, which was incorporated into Jetson Linux 35.5.0 |
 | uefi-202210.3         | stable      | [Jetson Linux 35.4.1](https://developer.nvidia.com/embedded/jetson-linux-r3541) | uefi-202210.3 release, which was incorporated into Jetson Linux 35.4.1 |
 | r35.6.0               | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | An alias for uefi-202210.4 |
