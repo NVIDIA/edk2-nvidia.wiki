@@ -15,6 +15,8 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | main                  |             | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | The main codeline, which will always track the most recent pre-release code |
 | r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
 | r36.4.3-updates       | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | Jetson Linux 36.4.3 release, plus updates |
+| uefi-202501.1         | pre-release | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202501.1 release |
+| uefi-202501.1-updates | pre-release | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202501.1 release, plus updates |
 | uefi-202501.0         | pre-release | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202501.0 release |
 | uefi-202501.0-updates | pre-release | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202501.0 release, plus updates |
 | uefi-202412.1         | pre-release | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202412.1 release |
