@@ -118,16 +118,20 @@ Steps to install requirements:
 To build a platform, change directory into the workspace and run the platform's
 build.sh.
 
-For example, to build Jetson:
+If you're building a Tegra image, you'll also need to provide a defconfig.
+This file determines the feature set for the image as well as the chip it will
+run on.  The Tegra platform was added with the uefi-202503 release.
+
+For example, to build the Tegra image with the t23x_general defconfig:
 
 ```
 cd nvidia-uefi
-edk2-nvidia/Platform/NVIDIA/Jetson/build.sh
+edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --init-defconfig edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs/t23x_general.defconfig
 ```
 
-To build Server:
+To build non-Tegra image, such as StandaloneMm:
 
 ```
 cd nvidia-uefi
-edk2-nvidia/Platform/NVIDIA/Server/build.sh
+edk2-nvidia/Platform/NVIDIA/StandaloneMm/build.sh
 ```

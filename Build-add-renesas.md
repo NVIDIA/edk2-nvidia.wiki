@@ -1,6 +1,6 @@
 # Building with the Renesas USB driver
 
-The Renesas USB driver supports the USB interface on the Server platform.
+The Renesas USB driver supports the USB interface on the Tegra platform.
 NVIDIA cannot distribute this driver, so it is not included by default.  These
 instructions outline how to download, unpack, and add the driver to the build.
 
@@ -24,7 +24,7 @@ the [build instructions](Build).
 
 ## Build
 Before building the following environment must be set.  Add the following to
-`edk2-nvidia/Platform/NVIDIA/Server/build.sh` prior to the "Prepare and build"
+`edk2-nvidia/Platform/NVIDIA/Tegra/build.sh` prior to the "Prepare and build"
 steps:
 
     STUART_BUILD_OPTIONS+=" --verbose"
@@ -32,4 +32,4 @@ steps:
     STUART_BUILD_OPTIONS+=" BLD_*_ENABLE_RENESAS_USB_FW=1"
     export STUART_BUILD_OPTIONS
 
-Once added, the Server platform can be built as normal.
+Once added, the Tegra platform can be built as normal.
