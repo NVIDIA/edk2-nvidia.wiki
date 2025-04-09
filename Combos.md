@@ -83,11 +83,14 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | stable202210          | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | The 202210 codeline |
 | uefi-202210.7         | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | uefi-202210.7 release |
 | uefi-202210.6         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.6 release |
+| uefi-202210.5.1         | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | uefi-202210.5.1 release, which was incorporated into Jetson Linux 35.6.1 |
 | uefi-202210.5         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.5 release, which was incorporated into Jetson Linux 35.6.0 |
 | uefi-202210.4         | stable      | [Jetson Linux 35.5.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | uefi-202210.4 release, which was incorporated into Jetson Linux 35.5.0 |
 | uefi-202210.3         | stable      | [Jetson Linux 35.4.1](https://developer.nvidia.com/embedded/jetson-linux-r3541) | uefi-202210.3 release, which was incorporated into Jetson Linux 35.4.1 |
-| r35.6.0               | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | An alias for uefi-202210.5 |
-| r35.6.0-updates       | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | Jetson Linux 35.6.0 release, plus updates |
+| r35.6.1               | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | An alias for uefi-202210.5.1 |
+| r35.6.1-updates       | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | Jetson Linux 35.6.1 release, plus updates |
+| r35.6.0               | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | An alias for uefi-202210.5 |
+| r35.6.0-updates       | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | Jetson Linux 35.6.0 release, plus updates |
 | r35.5.0               | stable      | [Jetson Linux 35.5.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | An alias for uefi-202210.4 |
 | r35.5.0-updates       | stable      | [Jetson Linux 35.5.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | Jetson Linux 35.5.0 release, plus updates |
 | r35.4.1               | stable      | [Jetson Linux 35.4.1](https://developer.nvidia.com/embedded/jetson-linux-r3541) | An alias for uefi-202210.3 |
