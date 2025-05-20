@@ -15,6 +15,8 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | main                  |             | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | The main codeline, which will always track the most recent pre-release code |
 | r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
 | r36.4.3-updates       | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | Jetson Linux 36.4.3 release, plus updates |
+| r36.4.5               | stable      | [IGX-SW 1.1.1](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.1) | An alias for uefi-202405.1.1 |
+| r36.4.5-updates       | stable      | [IGX-SW 1.1.1](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.1) | IGX-SW 1.1.1, plus updates |
 | uefi-202504.1         | pre-release | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202504.1 release |
 | uefi-202504.1-updates | pre-release | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202504.1 release, plus updates |
 | uefi-202504.0         | pre-release | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202504.0 release |
@@ -51,6 +53,7 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | r36.4.0-updates       | stable      | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | Jetson Linux 36.4.0 release, plus updates |
 | stable202405          | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | The 202405 codeline, which is the current release codeline |
 | uefi-202405.2         | release     | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202405.2 release |
+| uefi-202405.1.1       | release     | [IGX-SW 1.1.1](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.1) | uefi-202405.1.1 release |
 | uefi-202405.1         | release     | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | uefi-202405.1 release |
 | uefi-202405.0         | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202405.0 release |
 | uefi-202405.0-updates | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202405.0 release, plus updates |
