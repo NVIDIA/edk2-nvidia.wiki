@@ -6,13 +6,18 @@ provided.  This page lists the available combinations and their purpose.
 To configure edkrepo and to create a workspace, see the [Build instructions](Build).
 
 ## Supported
+* Jetson Linux 38.x supports Thor.
 * Jetson Linux 36.x supports Orin.
 * Jetson Linux 35.x supports Xavier and Orin.
+
+For more information, see the [Jetson Linux Archive](https://developer.nvidia.com/embedded/jetson-linux-archive).
 
 ## Available Combinations
 | Combo                 | Type        | Required (or later) | Description |
 |-----------------------|-------------|---------------------|-------------|
 | main                  |             | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | The main codeline, which will always track the most recent pre-release code |
+| r38.2                 | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | An alias for uefi-202506.2 |
+| r38.2-updates         | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | Jetson Linux 38.2 release, plus updates |
 | r36.4.4               | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | An alias for uefi-202405.3 |
 | r36.4.4-updates       | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | Jetson Linux 36.4.4 release, plus updates |
 | r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
@@ -25,6 +30,7 @@ To configure edkrepo and to create a workspace, see the [Build instructions](Bui
 | uefi-202507.1-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.1 release, plus updates |
 | uefi-202507.0         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.0 release |
 | uefi-202507.0-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.0 release, plus updates |
+| uefi-202506.2         | release     | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202506.2 release |
 | uefi-202506.1         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202506.1 release |
 | uefi-202506.1-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202506.1 release, plus updates |
 | uefi-202506.0         | pre-release | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202506.0 release |
