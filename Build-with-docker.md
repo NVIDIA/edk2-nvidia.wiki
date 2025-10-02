@@ -97,6 +97,9 @@ edk2_docker edkrepo clone nvidia-uefi NVIDIA-Platforms main
 
 ## Build UEFI
 
+At this stage, the workspace is ready to build images.  See the list of
+[available images](Images).
+
 The remaining steps depend on whether you are building a Tegra image or a
 non-Tegra image.
 
