@@ -115,23 +115,7 @@ Steps to install requirements:
 
 ## Build UEFI
 
-To build a platform, change directory into the workspace and run the platform's
-build.sh.
-
-If you're building a Tegra image, you'll also need to provide a defconfig.
-This file determines the feature set for the image as well as the chip it will
-run on.  The Tegra platform was added with the uefi-202503 release.
-
-For example, to build the Tegra image with the t23x_general defconfig:
-
-```
-cd nvidia-uefi
-edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --init-defconfig edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs/t23x_general.defconfig
-```
-
-To build non-Tegra image, such as StandaloneMm:
-
-```
-cd nvidia-uefi
-edk2-nvidia/Platform/NVIDIA/StandaloneMm/build.sh
-```
+From here, the build steps are the same as when building with docker, except
+that commands do not need to be run within the docker image.  See the
+[Build UEFI section of Build with docker](Build-with-docker.md#build-uefi)
+and remove `edk2_docker` from each instruction.

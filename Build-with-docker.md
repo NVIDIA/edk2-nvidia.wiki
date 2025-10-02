@@ -40,8 +40,12 @@ export EDK2_USER_ARGS="-v \"${HOME}\":\"${HOME}\" -e EDK2_DOCKER_USER_HOME=\"${H
 export EDK2_BUILD_ROOT="/build"
 export EDK2_BUILDROOT_ARGS="-v \"${EDK2_BUILD_ROOT}\":\"${EDK2_BUILD_ROOT}\""
 
+# Optional, build just the DEBUG or RELEASE image.  By default, both are built.
+# export EDK2_BUILD_ARGS="-e UEFI_DEBUG_ONLY=yes"
+# export EDK2_BUILD_ARGS="-e UEFI_RELEASE_ONLY=yes"
+
 # Create the alias
-alias edk2_docker="docker run -it --rm -w \"\$(pwd)\" ${EDK2_BUILDROOT_ARGS} ${EDK2_USER_ARGS} \"${EDK2_DEV_IMAGE}\""
+alias edk2_docker="docker run -it --rm -w \"\$(pwd)\" ${EDK2_BUILDROOT_ARGS} ${EDK2_USER_ARGS} ${EDK2_BUILD_ARGS} \"${EDK2_DEV_IMAGE}\""
 ```
 
 Verify the docker environment by running a simple command.  If necessary, the
@@ -93,23 +97,50 @@ edk2_docker edkrepo clone nvidia-uefi NVIDIA-Platforms main
 
 ## Build UEFI
 
-To build a platform, change directory into the workspace and run the platform's
-build.sh.
+The remaining steps depend on whether you are building a Tegra image or a
+non-Tegra image.
 
-If you're building a Tegra image, you'll also need to provide a defconfig.
-This file determines the feature set for the image as well as the chip it will
-run on.  The Tegra platform was added with the uefi-202503 release.
+Tegra can be used to generate images for multiple NVIDIA platforms. It uses
+[Kconfig](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)
+to configure the image's capabilities and features. Defconfig
+files are provided as configuration starting points. The Tegra platform was
+added with the uefi-202503 release.
 
-For example, to build the Tegra image with the t23x_general defconfig:
+
+### Building a Tegra image
+
+Tegra images must be configured with an initial defconfig. Defconfig files are
+provided in
+`edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs`.
+
+For example, to build a Tegra image based on t26x_general.defconfig:
 
 ```
 cd nvidia-uefi
-edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --init-defconfig edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs/t23x_general.defconfig
+edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --init-defconfig edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs/t26x_general.defconfig
 ```
 
-To build non-Tegra image, such as StandaloneMm:
+After providing the defconfig, `--menuconfig` can be used to customize the
+configuration. Note that when configuring, you might prefer to build just one
+image to avoid launching menuconfig twice.
+See [Configure docker](#configure-docker).  The configuration is shared between
+DEBUG and RELEASE images.
+
+```
+edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --menuconfig
+```
+
+You can also add `--skipallbuild` to skip the build after configuring.
+
+```
+edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --menuconfig --skipallbuild
+```
+
+### Building a non-Tegra image
+
+To build non-Tegra image, such as StandaloneMmJetson:
 
 ```
 cd nvidia-uefi
-edk2_docker edk2-nvidia/Platform/NVIDIA/StandaloneMm/build.sh
+edk2_docker edk2-nvidia/Platform/NVIDIA/StandaloneMmJetson/build.sh
 ```
