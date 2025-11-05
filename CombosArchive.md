@@ -111,6 +111,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | uefi-202210.5         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.5 release, which was incorporated into Jetson Linux 35.6.0 |
 | uefi-202210.4         | stable      | [Jetson Linux 35.5.0](https://developer.nvidia.com/embedded/jetson-linux-r3550) | uefi-202210.4 release, which was incorporated into Jetson Linux 35.5.0 |
 | uefi-202210.3         | stable      | [Jetson Linux 35.4.1](https://developer.nvidia.com/embedded/jetson-linux-r3541) | uefi-202210.3 release, which was incorporated into Jetson Linux 35.4.1 |
+| r35.6.2               | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | An alias for uefi-202210.5.2 |
+| r35.6.2-updates       | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | Jetson Linux 35.6.2 release, plus updates |
 | r35.6.1               | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | An alias for uefi-202210.5.1 |
 | r35.6.1-updates       | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | Jetson Linux 35.6.1 release, plus updates |
 | r35.6.0               | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | An alias for uefi-202210.5 |
