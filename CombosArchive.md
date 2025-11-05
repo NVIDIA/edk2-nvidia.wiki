@@ -105,6 +105,7 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | stable202305          | stable      | [Jetson Linux 35.3.1](https://developer.nvidia.com/embedded/jetson-linux-r3531) | The 202305 codeline |
 | uefi-202305.2         | stable      | [Jetson Linux 35.3.1](https://developer.nvidia.com/embedded/jetson-linux-r3531) | uefi-202305.2 release |
 | uefi-202305.2-updates | stable      | [Jetson Linux 35.3.1](https://developer.nvidia.com/embedded/jetson-linux-r3531) | uefi-202305.2 release, plus updates |
+| uefi-202210.7         | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | uefi-202210.7 release |
 | uefi-202210.6         | stable      | [Jetson Linux 35.6.0](https://developer.nvidia.com/embedded/jetson-linux-r3560) | uefi-202210.6 release |
 | uefi-202210.5.2       | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | uefi-202210.5.2 release, which was incorporated into Jetson Linux 35.6.2 |
 | uefi-202210.5.1       | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | uefi-202210.5.1 release, which was incorporated into Jetson Linux 35.6.1 |
