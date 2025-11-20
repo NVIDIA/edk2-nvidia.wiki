@@ -25,6 +25,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | uefi-202511.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202511.0 release |
 | uefi-202511.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202511.0 release, plus updates |
 | uefi-202506.2         | release     | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202506.2 release |
+| stable202504          | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | The 202504 codeline |
+| uefi-202504.2         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202504.2 pre-release |
 | stable202405          | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | The 202405 codeline, which is the current release codeline |
 | uefi-202405.3         | release     | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202405.3 release |
 | stable202210          | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | The 202210 codeline |
