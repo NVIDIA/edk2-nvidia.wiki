@@ -116,7 +116,7 @@ Tegra images must be configured with an initial defconfig. Defconfig files are
 provided in
 `edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs`.
 
-For example, to build a Tegra image based on t26x_general.defconfig:
+For example, to build a Tegra DEBUG image based on t26x_general.defconfig:
 
 ```
 cd nvidia-uefi
@@ -141,9 +141,38 @@ edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --menuconfig --skipallbui
 
 ### Building a non-Tegra image
 
-To build non-Tegra image, such as StandaloneMmJetson:
+To build non-Tegra DEBUG image, such as StandaloneMmJetson:
 
 ```
 cd nvidia-uefi
 edk2_docker edk2-nvidia/Platform/NVIDIA/StandaloneMmJetson/build.sh
+```
+
+## Building RELEASE images
+
+By default, build.sh only builds the DEBUG image.  To build the RELEASE image,
+the `--target RELEASE` argument must be provided.
+
+> [!NOTE]
+> Prior to uefi-202512.0, build.sh built both DEBUG and RELEASE by default.
+
+For example, to build a Tegra RELEASE image based on t26x_general.defconfig:
+
+```
+cd nvidia-uefi
+edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --init-defconfig edk2-nvidia/Platform/NVIDIA/Tegra/DefConfigs/t26x_general.defconfig --target RELEASE
+```
+
+Or after it has already been configured:
+
+```
+cd nvidia-uefi
+edk2_docker edk2-nvidia/Platform/NVIDIA/Tegra/build.sh --target RELEASE
+```
+
+To build non-Tegra RELEASE image, such as StandaloneMmJetson:
+
+```
+cd nvidia-uefi
+edk2_docker edk2-nvidia/Platform/NVIDIA/StandaloneMmJetson/build.sh --target RELEASE
 ```
