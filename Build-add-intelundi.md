@@ -52,6 +52,42 @@ the [build instructions](Build).
     unzip ../../../IntelUndi/APPS/EFI/OPENSRC/GigUndiDxe.zip
     cd -
 
+## Patch
+The following patch should be applied to avoid an ASSERT in I40eUndi after
+ExitBootServices.  This fix may be included in future versions of the driver.
+In that case, this step is no longer necessary.
+
+
+    cd edk2-intelundi
+
+    # Convert line-endings for patch
+    FILE="i40eUndiDxe/IntelUndiPkg/I40eUndiDxe/I40e.c"
+    cp "$FILE" "$FILE.bak"
+    tr -d '\r' < "$FILE" > "$FILE.lf"
+
+    # Patch the file
+    patch "$FILE.lf" <<'EOF'
+    diff --git a/i40eUndiDxe/IntelUndiPkg/I40eUndiDxe/I40e.c b/i40eUndiDxe/IntelUndiPkg/I40eUndiDxe/I40e.c
+    index 7f266e2..fb74af2 100644
+    --- a/i40eUndiDxe/IntelUndiPkg/I40eUndiDxe/I40e.c
+    +++ b/i40eUndiDxe/IntelUndiPkg/I40eUndiDxe/I40e.c
+    @@ -1394,6 +1394,7 @@ I40eShutdown (
+     Exit:
+       switch (Status) {
+       case EFI_SUCCESS:
+    +  case EFI_NOT_STARTED:
+         PxeStatcode = PXE_STATCODE_SUCCESS;
+         break;
+
+    EOF
+
+    # Convert patched file back to CRLF
+    sed 's/$/\r/' "$FILE.lf" > "$FILE"
+
+    # Clean up
+    rm "$FILE.lf"
+    cd -
+
 ## Build
 Before building the following environment must be set.  Add the following to
 `edk2-nvidia/Platform/NVIDIA/Tegra/build.sh` prior to the "Prepare and build"
