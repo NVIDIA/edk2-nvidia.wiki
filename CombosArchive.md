@@ -17,18 +17,18 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 ## Available Combinations
 | Combo                 | Type        | Required (or later) | Description |
 |-----------------------|-------------|---------------------|-------------|
-| r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
-| r36.4.3-updates       | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | Jetson Linux 36.4.3 release, plus updates |
-| uefi-202511.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202511.0 release |
-| uefi-202511.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202511.0 release, plus updates |
-| uefi-202510.1         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202510.1 release |
-| uefi-202510.1-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202510.1 release, plus updates |
-| uefi-202510.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202510.0 release |
-| uefi-202510.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202510.0 release, plus updates |
-| uefi-202509.1         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202509.1 release |
-| uefi-202509.1-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202509.1 release, plus updates |
-| uefi-202509.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202509.0 release |
-| uefi-202509.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202509.0 release, plus updates |
+| r38.2                 | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | An alias for uefi-202506.2 |
+| r38.2-updates         | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | Jetson Linux 38.2 release, plus updates |
+| uefi-202511.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202511.0 release |
+| uefi-202511.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202511.0 release, plus updates |
+| uefi-202510.1         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202510.1 release |
+| uefi-202510.1-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202510.1 release, plus updates |
+| uefi-202510.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202510.0 release |
+| uefi-202510.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202510.0 release, plus updates |
+| uefi-202509.1         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202509.1 release |
+| uefi-202509.1-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202509.1 release, plus updates |
+| uefi-202509.0         | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202509.0 release |
+| uefi-202509.0-updates | pre-release | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202509.0 release, plus updates |
 | uefi-202508.1         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202508.1 release |
 | uefi-202508.1-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202508.1 release, plus updates |
 | uefi-202508.0         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202508.0 release |
@@ -37,6 +37,7 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | uefi-202507.1-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.1 release, plus updates |
 | uefi-202507.0         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.0 release |
 | uefi-202507.0-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202507.0 release, plus updates |
+| uefi-202506.2         | release     | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | uefi-202506.2 release |
 | uefi-202506.1         | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202506.1 release |
 | uefi-202506.1-updates | pre-release | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | uefi-202506.1 release, plus updates |
 | uefi-202506.0         | pre-release | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202506.0 release |
@@ -73,6 +74,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | uefi-202408.0-updates | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202408.0 release, plus updates |
 | uefi-202406.0         | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202406.0 release |
 | uefi-202406.0-updates | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202406.0 release, plus updates |
+| r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
+| r36.4.3-updates       | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | Jetson Linux 36.4.3 release, plus updates |
 | r36.4.0               | stable      | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | An alias for uefi-202405.1 |
 | r36.4.0-updates       | stable      | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | Jetson Linux 36.4.0 release, plus updates |
 | uefi-202405.2         | release     | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | uefi-202405.2 release |
