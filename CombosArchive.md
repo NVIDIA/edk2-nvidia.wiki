@@ -78,6 +78,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | uefi-202408.0-updates | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202408.0 release, plus updates |
 | uefi-202406.0         | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202406.0 release |
 | uefi-202406.0-updates | pre-release | [Jetson Linux 36.3](https://developer.nvidia.com/embedded/jetson-linux-r363) | uefi-202406.0 release, plus updates |
+| r36.4.4               | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | An alias for uefi-202405.3 |
+| r36.4.4-updates       | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | Jetson Linux 36.4.4 release, plus updates |
 | r36.4.3               | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | An alias for uefi-202405.2 |
 | r36.4.3-updates       | stable      | [Jetson Linux 36.4.3](https://developer.nvidia.com/embedded/jetson-linux-r3643) | Jetson Linux 36.4.3 release, plus updates |
 | r36.4.0               | stable      | [Jetson Linux 36.4](https://developer.nvidia.com/embedded/jetson-linux-r3640) | An alias for uefi-202405.1 |
