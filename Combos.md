@@ -34,7 +34,7 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | stable202210          | stable      | [Jetson Linux 35.6.1](https://developer.nvidia.com/embedded/jetson-linux-r3561) | The 202210 codeline |
 | uefi-202210.8         | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | uefi-202210.8 release |
 | uefi-202210.5.3       | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | uefi-202210.5.3 release, which was incorporated into Jetson Linux 35.6.3 |
-| r35.6.3               | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | An alias for uefi-202210.5.3 |
-| r35.6.3-updates       | stable      | [Jetson Linux 35.6.2](https://developer.nvidia.com/embedded/jetson-linux-r3562) | Jetson Linux 35.6.3 release, plus updates |
+| r35.6.4               | stable      | [Jetson Linux 35.6.4](https://developer.nvidia.com/embedded/jetson-linux-r3564) | An alias for uefi-202210.5.3 |
+| r35.6.4-updates       | stable      | [Jetson Linux 35.6.4](https://developer.nvidia.com/embedded/jetson-linux-r3564) | Jetson Linux 35.6.4 release, plus updates |
 
 [Archived Combinations](CombosArchive)
