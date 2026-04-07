@@ -17,6 +17,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 ## Available Combinations
 | Combo                 | Type        | Required (or later) | Description |
 |-----------------------|-------------|---------------------|-------------|
+| uefi-202601.0         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202601.0 release |
+| uefi-202601.0-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202601.0 release, plus updates |
 | r38.2                 | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | An alias for uefi-202506.2 |
 | r38.2-updates         | stable      | [Jetson Linux 38.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.0) | Jetson Linux 38.2 release, plus updates |
 | uefi-202512.1         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202512.1 release |
