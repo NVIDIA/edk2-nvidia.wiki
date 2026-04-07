@@ -1,9 +1,7 @@
 # NVIDIA HID Documentation
 
-
-
 | Hardware device    | HID      | Introduced Platform | Documentation                                           |
-| :----------------- | :------- | :------------------ | :------------------------------------------------------ |
+| ------------------ | -------- | ------------------- | ------------------------------------------------------- |
 | 16550 UART         | NVDA0100 | Xavier              | Standard 16550 UART w/ 32-bit register spacing          |
 | I2C controller     | NVDA0301 | Xavier              |                                                         |
 | SATA               | NVDA1041 | Xavier              |                                                         |
