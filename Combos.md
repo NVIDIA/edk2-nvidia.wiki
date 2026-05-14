@@ -24,10 +24,10 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | r36.5.1-updates       | stable      | [IGX-SW 1.1.2](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.2) | IGX-SW 1.1.3, plus updates |
 | r36.5                 | stable      | [Jetson Linux 36.5](https://developer.nvidia.com/embedded/jetson-linux-r365) | An alias for uefi-202504.2 |
 | r36.5-updates         | stable      | [Jetson Linux 36.5](https://developer.nvidia.com/embedded/jetson-linux-r365) | Jetson Linux 36.5 release, plus updates |
+| uefi-202603.1         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.1 release |
+| uefi-202603.1-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.1 release, plus updates |
 | uefi-202603.0         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.0 release |
 | uefi-202603.0-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.0 release, plus updates |
-| uefi-202602.0         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202602.0 release |
-| uefi-202602.0-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202602.0 release, plus updates |
 | uefi-202506.4         | release     | [IGX-SW 2.0](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%202.0) | uefi-202506.4 release |
 | uefi-202506.3         | release     | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202506.3 release |
 | stable202504          | stable      | [Jetson Linux 36.4.4](https://developer.nvidia.com/embedded/jetson-linux-r3644) | The 202504 codeline |
