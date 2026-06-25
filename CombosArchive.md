@@ -17,6 +17,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 ## Available Combinations
 | Combo                 | Type        | Required (or later) | Description |
 |-----------------------|-------------|---------------------|-------------|
+| uefi-202603.1         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.1) | uefi-202603.1 release |
+| uefi-202603.1-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.1) | uefi-202603.1 release, plus updates |
 | uefi-202603.0         | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.0 release |
 | uefi-202603.0-updates | pre-release | [Jetson Linux 38.4](https://developer.nvidia.com/embedded/jetpack/downloads) | uefi-202603.0 release, plus updates |
 | r36.4.5               | stable      | [IGX-SW 1.1.1](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.1) | An alias for uefi-202405.1.1 |
