@@ -26,10 +26,10 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 | r36.5.1-updates       | stable      | [IGX-SW 1.1.2](https://developer.nvidia.com/igx-downloads?sortBy=igx_downloads%2Fsort%2Fdate%3Adesc&query=igx-sw%201.1.2) | IGX-SW 1.1.3, plus updates |
 | r36.5                 | stable      | [Jetson Linux 36.5](https://developer.nvidia.com/embedded/jetson-linux-r365) | An alias for uefi-202504.2 |
 | r36.5-updates         | stable      | [Jetson Linux 36.5](https://developer.nvidia.com/embedded/jetson-linux-r365) | Jetson Linux 36.5 release, plus updates |
+| uefi-202608.0         | pre-release | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202608.0 release |
+| uefi-202608.0-updates | pre-release | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202608.0 release, plus updates |
 | uefi-202606.1         | pre-release | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | uefi-202606.1 release |
 | uefi-202606.1-updates | pre-release | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | uefi-202606.1 release, plus updates |
-| uefi-202606.0         | pre-release | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | uefi-202606.0 release |
-| uefi-202606.0-updates | pre-release | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | uefi-202606.0 release, plus updates |
 | stable202603          | stable      | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | The 202603 codeline |
 | uefi-202603.3         | release     | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202603.3 release |
 | uefi-202603.2         | release     | [Jetson Linux 39.2](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2) | uefi-202603.2 release |
