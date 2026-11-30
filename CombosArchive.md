@@ -17,6 +17,8 @@ For more information, see the [Jetson Linux Archive](https://developer.nvidia.co
 ## Available Combinations
 | Combo                 | Type        | Required (or later) | Description |
 |-----------------------|-------------|---------------------|-------------|
+| uefi-202609.0         | pre-release | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202609.0 release |
+| uefi-202609.0-updates | pre-release | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202609.0 release, plus updates |
 | r39.2.1               | stable      | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | An alias for uefi-202603.3 |
 | r39.2.1-updates       | stable      | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | Jetson Linux 39.2.1 release, plus updates |
 | uefi-202608.1         | pre-release | [Jetson Linux 39.2.1](https://developer.nvidia.com/embedded/jetpack/downloads/archive-7.2.1) | uefi-202608.1 release |
